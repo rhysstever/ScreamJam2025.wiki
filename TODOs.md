@@ -5,14 +5,14 @@ Controls
 
 Map
 - Rooms
-  - Combat
-  - Health
-  - Upgrade/Offering
-  - Boss, occurs after 10 rooms
+  - Combat: defeat enemies to gain souls
+  - Health: heal flat amount
+  - Upgrade/Offering: make offerings of souls to get upgrades
 - Random room types chosen after current room is completed
   - Generating a map of connected rooms would be more complicated
   - We should just have 2 or 3 doors in every room that goes to a new room (simplifies room design)
-- Boss room after n number of rooms
+- Boss room after 10 rooms
+  - Player warned with a countdown after room 5
 
 Combat
 - Player
