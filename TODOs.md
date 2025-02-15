@@ -17,10 +17,14 @@ Map
 - Boss room after n number of rooms
 
 Combat
-- Is player melee or ranged?
-  - Could be both or either based on upgrades
-- Enemies should be either melee or ranged
-  - Ranged should generally have less health and attack slower
+- Player
+  - Is player melee or ranged?
+    - Could be both or either based on upgrades
+- Enemies
+  - Should be either melee or ranged
+  - Different types
+    - Basic: moves around randomly, doesnt attack, only damages when collided with
+    - Ranged: doesnt move, shoots out a projectile
 
 Upgrades/Offering
 - Give & take?
