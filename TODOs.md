@@ -31,6 +31,7 @@ Upgrades/Offering
 Boss
 - Maybe one for now
 - If beaten, player wins the run
+- Phased combat?
 
 Menus/UI
 - Main Menu
