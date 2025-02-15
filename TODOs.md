@@ -1,16 +1,14 @@
 ### Mechanics
 Controls
 - Movement
-- Attack
-  - Can the player attack in a different direction than its moving? 
+- Attack (aimed separate from movement)
 
 Map
 - Rooms
-  - Enemy
-  - Treasure
+  - Combat
   - Health
   - Upgrade/Offering
-  - Boss
+  - Boss, occurs after 10 rooms
 - Random room types chosen after current room is completed
   - Generating a map of connected rooms would be more complicated
   - We should just have 2 or 3 doors in every room that goes to a new room (simplifies room design)
@@ -27,14 +25,15 @@ Combat
     - Ranged: doesnt move, shoots out a projectile
 
 Upgrades/Offering
-- Give & take?
-  - Ex) More damage but less health
-  - Ex) AOE attack but slower attack speed
-- Or straight buff?
+- Trade offs
+  - Damage, fire rate, health, move speed
+  - Randomly generated (stats are not linked together)
+  - Ex) More damage but slower attack speed
+  - Ex) More health but slower move speed 
 
 Boss
-- Maybe one for now
-- If beaten, player wins the run
+- Run ends after boss
+  - Player either dies and loses or kills the boss and wins
 - Phased combat?
 
 Menus/UI
