@@ -28,8 +28,8 @@
 
 ## Assets
 - Map
-  - Floor 
-  - Walls
+  - Floor (tiled?)
+  - Walls (tiled?)
   - Doors (or 1 door and symbols for each room type)
 - Units
   - Player
