@@ -16,15 +16,15 @@
   - Ex) More damage but slower attack speed
   - Ex) More health but slower move speed 
 
-## Map
-- Rooms
-  - Combat: defeat enemies to gain souls
-  - Upgrade/Offering: make offerings of souls to get upgrades
-
 ### Boss
 - Run ends after boss
   - Player either dies and loses or kills the boss and wins
 - Phased combat?
+
+## Map
+- Rooms
+  - Combat: defeat enemies to gain souls
+  - Upgrade/Offering: make offerings of souls to get upgrades
 
 ## Assets
 - Units
