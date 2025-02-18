@@ -27,11 +27,16 @@
   - Upgrade/Offering: make offerings of souls to get upgrades
 
 ## Assets
+- Map
+  - Floor 
+  - Walls
+  - Doors (or 1 door and symbols for each room type)
 - Units
   - Player
   - Melee Enemy
   - Ranged Enemy
   - Boss
+  - Projectile(s)
 - Stat Icons
   - Health
   - Move Speed
