@@ -46,4 +46,6 @@
 - Pickups
   - Soul pickup
   - Health pickup
-  - Up/Down Arrows (combined with stat icons for upgrade pickups)
+  - Upgrades 
+    - 5 Pillars (each with a stat baked into it)
+    - 5 Stat icons: Health, Move Speed, Damage, Attack Speed, Projectile Speed
