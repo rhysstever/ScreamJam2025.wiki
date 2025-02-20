@@ -27,13 +27,19 @@
   - Upgrade/Offering: make offerings of souls to get upgrades
 
 ## Assets
+- Title (stretch): It Craves Offerings
+
+32x32
+
 - Map
-  - Floor (tiled)
-  - Walls (tiled)
-  - Doors (Combat, Healing, Upgrade, and Boss)
+  - Floors (tiled, with some variants)
+  - Walls (tiled, with some variants)
+    - Doors (Combat, Healing, Upgrade, and Boss)
+      - Closed and open variants
 - Units
-  - Player
-  - Base Enemy (2 variants)
+  - Player (potential variants)
+  - Enemy: 2 variants
+    - One with a weapon, one without
   - Boss
   - Player Projectile (Fireball)
   - Enemy Projectile (???)
@@ -41,5 +47,6 @@
   - Soul pickup
   - Health pickup
   - Upgrades 
-    - 5 Pillars (each with a stat baked into it)
-    - 5 Stat icons: Health, Move Speed, Damage, Attack Speed, Projectile Speed
+    - 5 Pillars (Each with a stat baked into it)
+    - 5 Stat icons (For on top of pillars and UI)
+      - Stats: Health, Move Speed, Damage, Attack Speed, Projectile Speed
