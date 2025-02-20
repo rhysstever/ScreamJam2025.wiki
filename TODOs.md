@@ -28,13 +28,12 @@
 
 ## Assets
 - Map
-  - Floor (tiled?)
-  - Walls (tiled?)
-  - Doors (or 1 door and symbols for each room type)
+  - Floor (tiled)
+  - Walls (tiled)
+  - Doors (Combat, Healing, Upgrade, and Boss)
 - Units
   - Player
-  - Melee Enemy
-  - Ranged Enemy
+  - Base Enemy (2 variants)
   - Boss
   - Projectile(s)
 - Stat Icons
