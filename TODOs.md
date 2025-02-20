@@ -35,7 +35,8 @@
   - Player
   - Base Enemy (2 variants)
   - Boss
-  - Projectile(s)
+  - Player Projectile (Fireball)
+  - Enemy Projectile (???)
 - Stat Icons
   - Health
   - Move Speed
