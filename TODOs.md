@@ -40,6 +40,5 @@
   - Soul pickup
   - Health pickup
   - Upgrades 
-    - 5 Pillars (Each with a stat baked into it)
     - 5 Stat icons (For on top of pillars and UI)
       - Stats: Health, Move Speed, Damage, Attack Speed, Projectile Speed
