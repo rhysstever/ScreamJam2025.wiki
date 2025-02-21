@@ -15,7 +15,7 @@
 - Phased combat?
 
 ## Assets
-Sprites
+### Sprites
 - Title (stretch): It Craves Offerings, 600x400
 - Units, 192x192
   - Enemy goo splatter
@@ -23,7 +23,7 @@ Sprites
   - Enemy Projectile (???)
 - Stat icons, 192x192
   - Move Speed, Attack Speed, and Projectile Speed
-Audio 
+### Audio 
 - Background music
 - Fireball launch
 - Fireball hit unit
