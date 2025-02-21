@@ -7,14 +7,7 @@
   - Should be either melee or ranged
   - Different types
     - Basic: moves around randomly, doesnt attack, only damages when collided with
-    - Ranged: doesnt move, shoots out a projectile
-
-### Upgrades/Offering
-- Trade offs
-  - Damage, fire rate, health, move speed, projectile speed
-  - Randomly generated (stats are not linked together)
-  - Ex) More damage but slower attack speed
-  - Ex) More health but slower move speed 
+    - Ranged: stops moving to shoot a projectile at the player
 
 ### Boss
 - Run ends after boss
