@@ -14,9 +14,6 @@
   - Player either dies and loses or kills the boss and wins
 - Phased combat?
 
-### Bugs
-- Show open door sprites when the doors are unlocked
-
 ## Assets
 - Title (stretch): It Craves Offerings, 600x400
 
