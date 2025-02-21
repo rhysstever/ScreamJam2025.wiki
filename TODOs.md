@@ -20,10 +20,7 @@
 192x192
 
 - Units
-  - Player (potential variants)
-  - Enemy
-    - Goo splatter
-  - Boss
+  - Enemy goo splatter
   - Player Projectile (Fireball)
   - Enemy Projectile (???)
 - Stat icons
