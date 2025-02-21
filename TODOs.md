@@ -18,18 +18,16 @@
 - Show open door sprites when the doors are unlocked
 
 ## Assets
-- Title (stretch): It Craves Offerings
+- Title (stretch): It Craves Offerings, 600x400
 
-32x32
+192x192
 
 - Units
   - Player (potential variants)
-  - Enemy: 2 variants
-    - One with a weapon, one without
+  - Enemy
+    - Goo splatter
   - Boss
   - Player Projectile (Fireball)
   - Enemy Projectile (???)
-- Pickups
-  - Upgrades 
-    - 5 Stat icons (For on top of pillars and UI)
-      - Stats: Health, Move Speed, Damage, Attack Speed, Projectile Speed
+- Stat icons
+  - Move Speed, Attack Speed, and Projectile Speed
