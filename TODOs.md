@@ -16,7 +16,6 @@
 
 ### Bugs
 - Show open door sprites when the doors are unlocked
-- Heal health to new max health not base max health
 
 ## Assets
 - Title (stretch): It Craves Offerings
