@@ -14,6 +14,10 @@
   - Player either dies and loses or kills the boss and wins
 - Phased combat?
 
+### Bugs
+- Show open door sprites when the doors are unlocked
+- Heal health to new max health not base max health
+
 ## Map
 - Rooms
   - Combat: defeat enemies to gain souls
