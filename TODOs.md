@@ -2,6 +2,12 @@
 ### Controls
 * Look/Aim with controller’s right stick
 
+### Upgrades
+* Small chance to get a firing upgrade
+  * Projectiles explode on collision
+  * Triple shot
+  * Projectiles bounce x times before destroying
+
 ### Combat
 * Enemies Types
   * Each enemy shoots differently
