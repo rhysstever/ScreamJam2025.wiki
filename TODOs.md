@@ -1,10 +1,11 @@
 ## Mechanics
-### Controls (stretch)
-- Look/Aim with controller’s right stick
+### Controls
+* Look/Aim with controller’s right stick
 
 ### Combat
-- Enemies
-  - Should be either melee or ranged
-  - Different types
-    - Basic: moves around randomly, doesnt attack, only damages when collided with
-    - Ranged: stops moving to shoot a projectile at the player
+* Enemies Types
+  * Each enemy shoots differently
+    * Rusher: Moves towards the player, trying to collide with them. Does not shoot
+    * Blaster: Shoots a blast of many projectiles, has a long delay before firing again
+    * Strafer: Shoots projectiles with a small delay in between each proceeding shot, while moving in another direction (not towards player)
+    * Sniper: Shoots one fast, accurate projectile. Has a medium delay before firing again. Moves away from player
