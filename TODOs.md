@@ -9,6 +9,10 @@
   * Projectiles bounce x times before destroying
 
 ### Combat
+* Boss 
+  * Boss indicates before it fires
+  * Boss moves towards player
+  * Boss health bar at the top of the screen
 * Enemies Types
   * Each enemy shoots differently
     * Rusher: Moves towards the player, trying to collide with them. Does not shoot
